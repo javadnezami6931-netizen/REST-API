@@ -26,3 +26,9 @@ git push -u origin main
 #cheking 
 https://github.com/javadnezami6931-netizen/logrotation
 #done
+----------------------------------------
+پوشه = پروژه
+git init = فعال کردن Git
+git add = انتخاب فایل
+git commit = ذخیره
+git push = فرستادن به GitHub
