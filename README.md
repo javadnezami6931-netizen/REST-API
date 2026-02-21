@@ -25,6 +25,10 @@ git branch -M main
 git push -u origin main
 #cheking 
 https://github.com/javadnezami6931-netizen/logrotation
+
+
+git config --global --add safe.directory /opt/project
+
 #done
 ----------------------------------------
 پوشه = پروژه
